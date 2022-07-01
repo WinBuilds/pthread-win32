@@ -6,8 +6,11 @@ MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{268FEBF5-90D9-4D50-8EA8-D712848A7A22}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "pthread_dll", "pthread.2019.vcxproj", "{5D459BA0-5EEB-47D3-A1C4-6B55C8D37EC0}"
+	ProjectSection(ProjectDependencies) = postProject
+		{A063DFAD-6995-4E1A-AFFF-E43DC11E95B1} = {A063DFAD-6995-4E1A-AFFF-E43DC11E95B1}
+	EndProjectSection
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "pthread_lib", "pthread_lib.2019.vcxproj", "{A063DFAD-6995-4E1A-AFFF-E43DC11E95B1}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "pthread_static_lib", "pthread_lib.2019.vcxproj", "{A063DFAD-6995-4E1A-AFFF-E43DC11E95B1}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "pthread_test", "Debug.2019.vcxproj", "{510AAB56-492A-4EF6-85AC-AD0F02BF5639}"
 EndProject
